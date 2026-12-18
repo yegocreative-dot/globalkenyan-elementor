@@ -1,0 +1,132 @@
+{
+  "version": "0.4",
+  "title": "GK Header",
+  "type": "header",
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "hdr0001",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "align_items": "center",
+        "gap": { "unit": "px", "size": 14, "column": "14", "row": "0" },
+        "min_height": { "unit": "px", "size": 60 },
+        "padding": { "unit": "px", "top": "8", "right": "32", "bottom": "8", "left": "32", "isLinked": false },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": { "unit": "px", "top": "0", "right": "0", "bottom": "1", "left": "0", "isLinked": false },
+        "border_color": "#e4e6ea",
+        "sticky": "top",
+        "sticky_on": ["desktop", "tablet", "mobile"],
+        "sticky_offset": { "unit": "px", "size": 0 },
+        "z_index": 50,
+        "flex_wrap": "wrap"
+      },
+      "elements": [
+        {
+          "id": "hdr0002",
+          "elType": "widget",
+          "widgetType": "theme-site-logo",
+          "settings": {
+            "width": { "unit": "px", "size": 46 }
+          },
+          "elements": []
+        },
+        {
+          "id": "hdr0003",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "GLOBAL KENYAN<span style=\"color:#CE1126\">.</span>",
+            "header_size": "div",
+            "title_color": "#1A1A1A",
+            "typography_typography": "custom",
+            "typography_font_family": "Outfit",
+            "typography_font_size": { "unit": "px", "size": 18 },
+            "typography_font_weight": "800",
+            "typography_letter_spacing": { "unit": "px", "size": 0.4 },
+            "align": "left"
+          },
+          "elements": []
+        },
+        {
+          "id": "hdr0004",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "align_items": "center",
+            "gap": { "unit": "px", "size": 10, "column": "10", "row": "0" },
+            "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "auto", "isLinked": false },
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "hdr0005",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "★ Top 100 Global Kenyans 2026",
+                "link": { "url": "#", "is_external": "", "nofollow": "" },
+                "background_background": "gradient",
+                "background_color": "#006b3f",
+                "background_color_b": "#bb0a1e",
+                "background_gradient_angle": { "unit": "deg", "size": 90 },
+                "border_radius": { "unit": "px", "top": "6", "right": "6", "bottom": "6", "left": "6", "isLinked": true },
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 13 },
+                "typography_font_weight": "700",
+                "text_padding": { "unit": "px", "top": "10", "right": "16", "bottom": "10", "left": "16", "isLinked": false },
+                "button_box_shadow_box_shadow_type": "yes",
+                "button_box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 2,
+                  "blur": 6,
+                  "spread": 0,
+                  "color": "rgba(187,10,30,0.25)"
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "hdr0006",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "primary",
+                "layout": "horizontal",
+                "pointer": "none",
+                "toggle": "burger",
+                "color_menu_item": "#1A1A1A",
+                "color_menu_item_hover": "#007A33",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 14 },
+                "typography_font_weight": "600"
+              },
+              "elements": []
+            },
+            {
+              "id": "hdr0007",
+              "elType": "widget",
+              "widgetType": "icon",
+              "settings": {
+                "selected_icon": { "value": "fas fa-search", "library": "fa-solid" },
+                "primary_color": "#1A1A1A",
+                "size": { "unit": "px", "size": 18 },
+                "link": { "url": "/?s=", "is_external": "", "nofollow": "" }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

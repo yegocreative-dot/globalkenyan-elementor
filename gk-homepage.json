@@ -1,0 +1,499 @@
+{
+  "version": "0.4",
+  "title": "GK Homepage",
+  "type": "page",
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "hom0001",
+      "elType": "container",
+      "settings": {
+        "content_width": { "unit": "px", "size": 1320 },
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "gap": { "unit": "px", "size": 0, "column": "0", "row": "0" },
+        "padding": { "unit": "px", "top": "22", "right": "0", "bottom": "40", "left": "0", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "hom0010",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "gap": { "unit": "px", "size": 14, "column": "14", "row": "14" },
+            "width": { "unit": "px", "size": 268 },
+            "width_tablet": { "unit": "%", "size": 100 },
+            "width_mobile": { "unit": "%", "size": 100 },
+            "padding": { "unit": "px", "top": "18", "right": "14", "bottom": "18", "left": "14", "isLinked": false },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": { "unit": "px", "top": "0", "right": "1", "bottom": "0", "left": "0", "isLinked": false },
+            "border_color": "#e4e6ea"
+          },
+          "elements": [
+            {
+              "id": "hom0011",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": { "url": "https://picsum.photos/seed/gk-ad/400/500", "id": "" },
+                "image_size": "full",
+                "link": { "url": "#", "is_external": "", "nofollow": "" },
+                "border_radius": { "unit": "px", "top": "10", "right": "10", "bottom": "10", "left": "10", "isLinked": true }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0012",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#e4e6ea",
+                "weight": { "unit": "px", "size": 1 },
+                "gap": { "unit": "px", "size": 14 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0013",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Categories",
+                "header_size": "h6",
+                "title_color": "#6a6a78",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 11 },
+                "typography_font_weight": "700",
+                "typography_text_transform": "uppercase",
+                "typography_letter_spacing": { "unit": "px", "size": 1.2 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0014",
+              "elType": "widget",
+              "widgetType": "wp-widget-categories",
+              "settings": {
+                "title": "Categories",
+                "count": "on",
+                "hierarchical": "on"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "hom0020",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "gap": { "unit": "px", "size": 30, "column": "30", "row": "30" },
+            "width": { "unit": "px", "size": 400 },
+            "width_tablet": { "unit": "%", "size": 100 },
+            "width_mobile": { "unit": "%", "size": 100 },
+            "flex_grow": 1,
+            "min_width": { "unit": "px", "size": 0 },
+            "padding": { "unit": "px", "top": "0", "right": "22", "bottom": "0", "left": "22", "isLinked": false }
+          },
+          "elements": [
+            {
+              "id": "hom0030",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "align_items": "center",
+                "gap": { "unit": "px", "size": 14, "column": "14", "row": "14" },
+                "min_height": { "unit": "px", "size": 230 },
+                "background_background": "classic",
+                "background_color": "#007A33",
+                "border_radius": { "unit": "px", "top": "14", "right": "14", "bottom": "14", "left": "14", "isLinked": true },
+                "overflow": "hidden",
+                "padding": { "unit": "px", "top": "14", "right": "14", "bottom": "14", "left": "14", "isLinked": true },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 6,
+                  "blur": 18,
+                  "spread": 0,
+                  "color": "rgba(20,17,15,0.06)"
+                }
+              },
+              "elements": [
+                {
+                  "id": "hom0031",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "gap": { "unit": "px", "size": 8, "column": "8", "row": "8" },
+                    "width": { "unit": "%", "size": 62 },
+                    "width_mobile": { "unit": "%", "size": 100 },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": { "unit": "px", "top": "12", "right": "12", "bottom": "12", "left": "12", "isLinked": true },
+                    "padding": { "unit": "px", "top": "24", "right": "26", "bottom": "24", "left": "26", "isLinked": false },
+                    "justify_content": "center",
+                    "z_index": 2
+                  },
+                  "elements": [
+                    {
+                      "id": "hom0032",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "The Diaspora Hub",
+                        "header_size": "h6",
+                        "title_color": "#007A33",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Outfit",
+                        "typography_font_size": { "unit": "px", "size": 11 },
+                        "typography_font_weight": "700",
+                        "typography_text_transform": "uppercase",
+                        "typography_letter_spacing": { "unit": "px", "size": 1.4 }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "hom0033",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Kenya ni Home",
+                        "header_size": "h2",
+                        "title_color": "#2e2a3b",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Outfit",
+                        "typography_font_size": { "unit": "px", "size": 32 },
+                        "typography_font_weight": "800",
+                        "typography_line_height": { "unit": "em", "size": 1.12 }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "hom0034",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Your trusted connection to Kenya. Find practical guides, reliable information and on-the-ground support — wherever you are in the world.</p>",
+                        "text_color": "#3b3561",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Georgia",
+                        "typography_font_size": { "unit": "px", "size": 15 },
+                        "typography_line_height": { "unit": "em", "size": 1.5 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "hom0035",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "align_items": "center",
+                    "gap": { "unit": "px", "size": 4, "column": "4", "row": "4" },
+                    "width": { "unit": "px", "size": 96 },
+                    "background_background": "classic",
+                    "background_color": "#014d20",
+                    "border_radius": { "unit": "px", "top": "10", "right": "10", "bottom": "10", "left": "10", "isLinked": true },
+                    "border_border": "solid",
+                    "border_width": { "unit": "px", "top": "6", "right": "6", "bottom": "6", "left": "6", "isLinked": true },
+                    "border_color": "#FFFFFF",
+                    "padding": { "unit": "px", "top": "10", "right": "6", "bottom": "10", "left": "6", "isLinked": false },
+                    "margin": { "unit": "px", "top": "0", "right": "18", "bottom": "0", "left": "auto", "isLinked": false },
+                    "z_index": 3
+                  },
+                  "elements": [
+                    {
+                      "id": "hom0036",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Trusted",
+                        "header_size": "div",
+                        "title_color": "#FFFFFF",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Outfit",
+                        "typography_font_size": { "unit": "px", "size": 13 },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "hom0037",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "GK",
+                        "header_size": "div",
+                        "title_color": "#FFFFFF",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Outfit",
+                        "typography_font_size": { "unit": "px", "size": 22 },
+                        "typography_font_weight": "800"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "hom0038",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "In Kenya",
+                        "header_size": "div",
+                        "title_color": "#FFFFFF",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Outfit",
+                        "typography_font_size": { "unit": "px", "size": 11 }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "hom0039",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": { "url": "https://picsum.photos/seed/gk-nh2/220/260", "id": "" },
+                    "image_size": "full",
+                    "position": "absolute",
+                    "offset_x": { "unit": "%", "size": 62 },
+                    "offset_y": { "unit": "%", "size": 6 },
+                    "width": { "unit": "px", "size": 110 },
+                    "border_width": { "unit": "px", "top": "7", "right": "7", "bottom": "7", "left": "7", "isLinked": true },
+                    "border_color": "#FFFFFF",
+                    "z_index": 1,
+                    "_transform_rotateZ_effect": { "unit": "px", "size": 5 },
+                    "_mobile_visibility": "hidden",
+                    "_tablet_visibility": "hidden"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "hom0070",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": { "url": "https://picsum.photos/seed/gk-nh4/240/280", "id": "" },
+                    "image_size": "full",
+                    "position": "absolute",
+                    "offset_x": { "unit": "%", "size": 80 },
+                    "offset_y": { "unit": "%", "size": 45 },
+                    "width": { "unit": "px", "size": 100 },
+                    "border_width": { "unit": "px", "top": "7", "right": "7", "bottom": "7", "left": "7", "isLinked": true },
+                    "border_color": "#FFFFFF",
+                    "z_index": 1,
+                    "_transform_rotateZ_effect": { "unit": "px", "size": -6 },
+                    "_mobile_visibility": "hidden",
+                    "_tablet_visibility": "hidden"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "hom0071",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": { "url": "https://picsum.photos/seed/gk-nh6/220/256", "id": "" },
+                    "image_size": "full",
+                    "position": "absolute",
+                    "offset_x": { "unit": "%", "size": 68 },
+                    "offset_y": { "unit": "%", "size": 70 },
+                    "width": { "unit": "px", "size": 96 },
+                    "border_width": { "unit": "px", "top": "7", "right": "7", "bottom": "7", "left": "7", "isLinked": true },
+                    "border_color": "#FFFFFF",
+                    "z_index": 1,
+                    "_transform_rotateZ_effect": { "unit": "px", "size": 4 },
+                    "_mobile_visibility": "hidden",
+                    "_tablet_visibility": "hidden"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "hom0040",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Today's Top Picks",
+                "header_size": "h2",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 18 },
+                "typography_font_weight": "800",
+                "typography_text_transform": "uppercase",
+                "typography_letter_spacing": { "unit": "px", "size": 1 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0041",
+              "elType": "widget",
+              "widgetType": "loop-carousel",
+              "settings": {
+                "slides_per_view": 3,
+                "slides_per_view_tablet": 2,
+                "slides_per_view_mobile": 1,
+                "slides_to_scroll": 1,
+                "autoplay": "yes",
+                "autoplay_speed": 5000,
+                "infinite": "yes",
+                "speed": 450,
+                "navigation": "both",
+                "arrows_position": "outside",
+                "space_between": { "unit": "px", "size": 12 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0050",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Trending Across the Diaspora",
+                "header_size": "h2",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 28 },
+                "typography_font_weight": "700"
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0051",
+              "elType": "widget",
+              "widgetType": "loop-grid",
+              "settings": {
+                "columns": 4,
+                "columns_tablet": 2,
+                "columns_mobile": 1,
+                "posts_per_page": 4,
+                "column_gap": { "unit": "px", "size": 18 },
+                "row_gap": { "unit": "px", "size": 18 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0060",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "gap": { "unit": "px", "size": 16, "column": "16", "row": "16" },
+                "background_background": "classic",
+                "background_color": "#f5f6f7",
+                "border_radius": { "unit": "px", "top": "10", "right": "10", "bottom": "10", "left": "10", "isLinked": true },
+                "padding": { "unit": "px", "top": "16", "right": "16", "bottom": "16", "left": "16", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "hom0061",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Global Kenyan Voices — Watch",
+                    "header_size": "h2",
+                    "title_color": "#1a1a2e",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Outfit",
+                    "typography_font_size": { "unit": "px", "size": 18 },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "hom0062",
+                  "elType": "widget",
+                  "widgetType": "loop-grid",
+                  "settings": {
+                    "columns": 4,
+                    "columns_tablet": 2,
+                    "columns_mobile": 1,
+                    "posts_per_page": 4,
+                    "column_gap": { "unit": "px", "size": 18 },
+                    "row_gap": { "unit": "px", "size": 18 }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "hom0080",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "The Diaspora Toolkit",
+                "header_size": "h2",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 28 },
+                "typography_font_weight": "700"
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0081",
+              "elType": "widget",
+              "widgetType": "loop-grid",
+              "settings": {
+                "columns": 4,
+                "columns_tablet": 2,
+                "columns_mobile": 1,
+                "posts_per_page": 4,
+                "column_gap": { "unit": "px", "size": 18 },
+                "row_gap": { "unit": "px", "size": 18 }
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0090",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Your Kenya Playbook",
+                "header_size": "h2",
+                "title_color": "#1a1a2e",
+                "typography_typography": "custom",
+                "typography_font_family": "Outfit",
+                "typography_font_size": { "unit": "px", "size": 28 },
+                "typography_font_weight": "700"
+              },
+              "elements": []
+            },
+            {
+              "id": "hom0091",
+              "elType": "widget",
+              "widgetType": "loop-grid",
+              "settings": {
+                "columns": 4,
+                "columns_tablet": 2,
+                "columns_mobile": 1,
+                "posts_per_page": 4,
+                "column_gap": { "unit": "px", "size": 18 },
+                "row_gap": { "unit": "px", "size": 18 }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
