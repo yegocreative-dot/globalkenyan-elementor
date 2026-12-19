@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Creative Kigen — Menu Design service tile (1080x1080)</title>
+  <desc>Menu design service promo. Food imagery is a vector placeholder — swap in owned photography.</desc>
+  <defs>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a2c1a"/>
+      <stop offset="1" stop-color="#2a160c"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d27a"/>
+      <stop offset="1" stop-color="#c9a24b"/>
+    </linearGradient>
+    <g id="ck-mark">
+      <path d="M34 2 A30 30 0 0 0 34 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+      <rect x="40" y="10" width="10" height="44" fill="#f7941d"/>
+      <path d="M50 32 L76 10 H88 L56 36 Z" fill="#f7941d"/>
+      <path d="M56 34 L88 60 H74 L50 42 Z" fill="#fbb03b"/>
+    </g>
+    <g id="ck-logo">
+      <use href="#ck-mark"/>
+      <text x="100" y="30" font-size="30" font-weight="800" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Creative</text>
+      <text x="100" y="60" font-size="30" font-weight="300" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Kigen</text>
+    </g>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="1080" height="1080" fill="url(#woodGrad)"/>
+    <g stroke="#1c0e06" stroke-width="3" opacity="0.6">
+      <path d="M0 270 H1080"/>
+      <path d="M0 540 H1080"/>
+      <path d="M0 810 H1080"/>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Menu cover mockup" id="layer-menu">
+    <g transform="rotate(-4 500 480)">
+      <rect x="232" y="172" width="560" height="640" rx="12" fill="#000000" opacity="0.25"/>
+      <rect x="220" y="160" width="560" height="640" rx="12" fill="#1c1c1e" stroke="#3a3a3c" stroke-width="2"/>
+      <rect x="244" y="184" width="512" height="592" rx="6" fill="none" stroke="#c9a24b" stroke-width="2"/>
+      <use href="#ck-logo" color="#f3ead7" transform="translate(272,212) scale(0.65)"/>
+      <text x="500" y="440" font-size="150" fill="url(#goldGrad)" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', cursive">Menu</text>
+      <text x="500" y="500" font-size="30" font-weight="400" fill="#c9a24b" text-anchor="middle" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Good Food. Good Mood.</text>
+      <g id="plate-placeholder">
+        <circle cx="610" cy="660" r="105" fill="#efe9dc"/>
+        <circle cx="610" cy="660" r="82" fill="#ffffff"/>
+        <circle cx="585" cy="640" r="24" fill="#d43f2f"/>
+        <circle cx="635" cy="655" r="20" fill="#e0b34c"/>
+        <ellipse cx="590" cy="690" rx="26" ry="14" fill="#5c8a3c" transform="rotate(-20 590 690)"/>
+        <circle cx="640" cy="700" r="14" fill="#d43f2f"/>
+        <path d="M560 660 q20 -30 45 -20" stroke="#5c8a3c" stroke-width="8" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Service label" id="layer-label" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <circle cx="90" cy="972" r="36" fill="#f7941d"/>
+    <path d="M82 952 v14 M88 952 v14 M94 952 v14 M82 966 q6 10 12 0 M88 966 v22" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M100 952 q8 8 0 28" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <text x="146" y="958" font-size="40" font-weight="800" fill="#ffffff">Menu</text>
+    <text x="146" y="1004" font-size="40" font-weight="800" fill="#ffffff">Design</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Next arrow" id="layer-arrow">
+    <circle cx="984" cy="972" r="36" fill="#ffffff"/>
+    <path d="M972 972 h22 M986 964 l8 8 -8 8" fill="none" stroke="#8a84a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

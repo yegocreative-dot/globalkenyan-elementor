@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Creative Kigen — Social Media Design service tile (1080x1080)</title>
+  <desc>Social media design service promo. Portrait photography is a vector placeholder — swap in owned imagery.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33115e"/>
+      <stop offset="0.5" stop-color="#5b2d8e"/>
+      <stop offset="1" stop-color="#f7941d"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1450"/>
+      <stop offset="1" stop-color="#4a1d7a"/>
+    </linearGradient>
+    <g id="ck-mark">
+      <path d="M34 2 A30 30 0 0 0 34 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+      <rect x="40" y="10" width="10" height="44" fill="#f7941d"/>
+      <path d="M50 32 L76 10 H88 L56 36 Z" fill="#f7941d"/>
+      <path d="M56 34 L88 60 H74 L50 42 Z" fill="#fbb03b"/>
+    </g>
+    <g id="ck-logo">
+      <use href="#ck-mark"/>
+      <text x="100" y="30" font-size="30" font-weight="800" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Creative</text>
+      <text x="100" y="60" font-size="30" font-weight="300" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Kigen</text>
+    </g>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="1080" height="1080" fill="url(#bgGrad)"/>
+    <circle cx="120" cy="140" r="200" fill="#ffffff" opacity="0.06"/>
+    <circle cx="980" cy="880" r="260" fill="#ffffff" opacity="0.06"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Phone mockup" id="layer-phone" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <rect x="342" y="142" width="420" height="740" rx="54" fill="#000000" opacity="0.25"/>
+    <rect x="330" y="130" width="420" height="740" rx="54" fill="#101018"/>
+    <rect x="348" y="148" width="384" height="704" rx="40" fill="url(#screenGrad)"/>
+    <rect x="480" y="148" width="120" height="26" rx="13" fill="#101018"/>
+    <use href="#ck-logo" color="#ffffff" transform="translate(380,196) scale(0.6)"/>
+    <text x="540" y="356" font-size="64" font-weight="800" fill="#ffffff" text-anchor="middle">Dream</text>
+    <text x="540" y="444" font-size="90" fill="#f7941d" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', cursive">Bigger</text>
+    <g id="portrait-placeholder">
+      <rect x="380" y="470" width="320" height="250" rx="16" fill="#ffffff" opacity="0.10"/>
+      <g transform="translate(540,595)" stroke="#ffffff" stroke-opacity="0.6" fill="none" stroke-width="6">
+        <rect x="-46" y="-36" width="92" height="72" rx="8"/>
+        <circle cx="-20" cy="-12" r="8"/>
+        <path d="M-46 24 L-12 -8 L10 14 L26 0 L46 24"/>
+      </g>
+    </g>
+    <rect x="440" y="760" width="200" height="56" rx="28" fill="#f7941d"/>
+    <text x="540" y="796" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Let's Grow</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Service label" id="layer-label" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <circle cx="90" cy="972" r="36" fill="#f7941d"/>
+    <path d="M74 964 l20 -8 v32 l-20 -8 Z" fill="#ffffff"/>
+    <path d="M78 984 l4 10 h8 l-4 -12" fill="#ffffff"/>
+    <path d="M100 958 q10 14 0 28" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <text x="146" y="958" font-size="40" font-weight="800" fill="#ffffff">Social Media</text>
+    <text x="146" y="1004" font-size="40" font-weight="800" fill="#ffffff">Design</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Next arrow" id="layer-arrow">
+    <circle cx="984" cy="972" r="36" fill="#ffffff"/>
+    <path d="M972 972 h22 M986 964 l8 8 -8 8" fill="none" stroke="#8a84a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
