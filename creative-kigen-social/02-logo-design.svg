@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Creative Kigen — Logo Design service tile (1080x1080)</title>
+  <desc>Logo design service promo. Editable vector recreation with named layers.</desc>
+  <defs>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbb03b"/>
+      <stop offset="1" stop-color="#f7941d"/>
+    </linearGradient>
+    <g id="ck-mark">
+      <path d="M34 2 A30 30 0 0 0 34 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+      <rect x="40" y="10" width="10" height="44" fill="#f7941d"/>
+      <path d="M50 32 L76 10 H88 L56 36 Z" fill="#f7941d"/>
+      <path d="M56 34 L88 60 H74 L50 42 Z" fill="#fbb03b"/>
+    </g>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="1080" height="1080" fill="#f2f0f6"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Decorations" id="layer-decor">
+    <circle cx="1080" cy="0" r="230" fill="#4b2a7b"/>
+    <path d="M1080 330 A330 330 0 0 1 750 0" fill="none" stroke="#f7941d" stroke-width="30"/>
+    <path d="M1080 1080 V880 C960 920 890 1000 872 1080 Z" fill="#4b2a7b"/>
+    <path d="M1080 800 A280 280 0 0 0 800 1080" fill="none" stroke="#f7941d" stroke-width="24"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Brand card mockup" id="layer-card" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <g transform="rotate(-8 540 450)">
+      <rect x="252" y="212" width="600" height="420" rx="18" fill="#000000" opacity="0.08"/>
+      <rect x="240" y="200" width="600" height="420" rx="18" fill="#ffffff"/>
+      <use href="#ck-mark" color="#221547" transform="translate(468,268) scale(1.6)"/>
+      <text x="540" y="452" font-size="72" font-weight="800" fill="#221547" text-anchor="middle">Your Brand</text>
+      <text x="540" y="516" font-size="30" font-weight="500" letter-spacing="10" fill="#6f6880" text-anchor="middle">BIGGER. BOLDER.</text>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Service label" id="layer-label" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <circle cx="90" cy="972" r="36" fill="#f7941d"/>
+    <path d="M90 950 L102 968 L90 992 L78 968 Z" fill="#ffffff"/>
+    <path d="M90 992 V974" stroke="#f7941d" stroke-width="3"/>
+    <circle cx="90" cy="968" r="3" fill="#f7941d"/>
+    <text x="146" y="958" font-size="40" font-weight="800" fill="#221547">Logo</text>
+    <text x="146" y="1004" font-size="40" font-weight="800" fill="#221547">Design</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Next arrow" id="layer-arrow">
+    <circle cx="984" cy="972" r="36" fill="#ffffff"/>
+    <path d="M972 972 h22 M986 964 l8 8 -8 8" fill="none" stroke="#8a84a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

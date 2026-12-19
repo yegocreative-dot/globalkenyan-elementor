@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Creative Kigen — Enter 2027 hero (1080x1080)</title>
+  <desc>Social media hero design. Photography from the original is replaced with vector placeholders — swap in owned imagery.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150c2e"/>
+      <stop offset="0.55" stop-color="#2c1a5e"/>
+      <stop offset="1" stop-color="#4b2a7b"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbb03b"/>
+      <stop offset="1" stop-color="#f7941d"/>
+      </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdc01e"/>
+      <stop offset="1" stop-color="#f7941d"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd976"/>
+      <stop offset="0.7" stop-color="#f7941d"/>
+      <stop offset="1" stop-color="#f7941d" stop-opacity="0"/>
+    </radialGradient>
+    <g id="ck-mark">
+      <path d="M34 2 A30 30 0 0 0 34 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+      <rect x="40" y="10" width="10" height="44" fill="#f7941d"/>
+      <path d="M50 32 L76 10 H88 L56 36 Z" fill="#f7941d"/>
+      <path d="M56 34 L88 60 H74 L50 42 Z" fill="#fbb03b"/>
+    </g>
+    <g id="ck-logo">
+      <use href="#ck-mark"/>
+      <text x="100" y="30" font-size="30" font-weight="800" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Creative</text>
+      <text x="100" y="60" font-size="30" font-weight="300" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Kigen</text>
+    </g>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="1080" height="1080" fill="url(#bgGrad)"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Decorative sweeps" id="layer-decor">
+    <path d="M1080 0 H660 C800 100 950 210 1080 280 Z" fill="url(#orangeGrad)"/>
+    <path d="M1080 470 C920 370 830 190 800 0 H1080 Z" fill="#6a3aa0" opacity="0.8"/>
+    <path d="M1080 620 C950 520 880 330 870 120 L1080 60 Z" fill="#f7941d" opacity="0.85"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Sun and skyline" id="layer-skyline">
+    <circle cx="640" cy="700" r="190" fill="url(#sunGrad)"/>
+    <g fill="#120a26">
+      <rect x="0" y="820" width="90" height="120"/>
+      <rect x="100" y="760" width="70" height="180"/>
+      <rect x="180" y="840" width="110" height="100"/>
+      <rect x="300" y="700" width="80" height="240"/>
+      <rect x="380" y="800" width="60" height="140"/>
+      <rect x="700" y="780" width="90" height="160"/>
+      <rect x="800" y="720" width="70" height="220"/>
+      <rect x="880" y="820" width="100" height="120"/>
+      <rect x="990" y="760" width="90" height="180"/>
+      <rect x="0" y="920" width="1080" height="160"/>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Business figure" id="layer-figure" fill="#0d0718">
+    <circle cx="560" cy="650" r="26"/>
+    <path d="M536 686 Q560 674 584 686 L596 800 H524 Z"/>
+    <path d="M532 800 h22 l-6 120 h-24 Z"/>
+    <path d="M566 800 h22 l10 120 h-24 Z"/>
+    <rect x="596" y="770" width="52" height="38" rx="5"/>
+    <path d="M610 770 v-8 h24 v8" fill="none" stroke="#0d0718" stroke-width="6"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Headline" id="layer-headline" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <text x="90" y="320" font-size="118" font-weight="800" fill="#ffffff">Enter</text>
+    <text x="86" y="500" font-size="190" font-weight="800" fill="url(#textGrad)">2027</text>
+    <text x="92" y="590" font-size="56" font-weight="600" fill="#ffffff">with a Brand</text>
+    <text x="92" y="656" font-size="56" font-weight="600" fill="#ffffff">That Means</text>
+    <text x="92" y="736" font-size="66" font-weight="800" font-style="italic" fill="#f7941d">Business</text>
+    <path d="M92 770 C200 800 320 800 420 772" fill="none" stroke="#f7941d" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Logo" id="layer-logo">
+    <use href="#ck-logo" color="#ffffff" transform="translate(64,56) scale(0.9)"/>
+  </g>
+</svg>

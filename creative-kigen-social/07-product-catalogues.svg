@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Creative Kigen — Product Catalogues service tile (1080x1080)</title>
+  <desc>Product catalogues service promo. Product photos are simple vector icons — replace with owned imagery.</desc>
+  <defs>
+    <g id="ck-mark">
+      <path d="M34 2 A30 30 0 0 0 34 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+      <rect x="40" y="10" width="10" height="44" fill="#f7941d"/>
+      <path d="M50 32 L76 10 H88 L56 36 Z" fill="#f7941d"/>
+      <path d="M56 34 L88 60 H74 L50 42 Z" fill="#fbb03b"/>
+    </g>
+    <g id="ck-logo">
+      <use href="#ck-mark"/>
+      <text x="100" y="30" font-size="30" font-weight="800" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Creative</text>
+      <text x="100" y="60" font-size="30" font-weight="300" fill="currentColor" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">Kigen</text>
+    </g>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="1080" height="1080" fill="#f1eff5"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Decorations" id="layer-decor">
+    <circle cx="1080" cy="0" r="230" fill="#4b2a7b"/>
+    <path d="M1080 330 A330 330 0 0 1 750 0" fill="none" stroke="#f7941d" stroke-width="30"/>
+    <path d="M0 1080 V980 C50 1000 80 1040 86 1080 Z" fill="#4b2a7b"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Catalogue mockup" id="layer-catalogue" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <rect x="180" y="748" width="720" height="30" rx="15" fill="#000000" opacity="0.06"/>
+    <g transform="rotate(-3 350 490)">
+      <rect x="170" y="220" width="370" height="540" rx="8" fill="#221547"/>
+      <use href="#ck-logo" color="#ffffff" transform="translate(210,260) scale(0.6)"/>
+      <text x="210" y="430" font-size="54" font-weight="800" fill="#ffffff">Product</text>
+      <text x="210" y="490" font-size="54" font-weight="800" fill="#ffffff">Catalogue</text>
+      <text x="210" y="546" font-size="23" font-weight="400" fill="#cfc6e8">Explore. Choose. Grow.</text>
+      <path d="M210 586 h90" stroke="#f7941d" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(3 730 490)">
+      <rect x="540" y="220" width="370" height="540" rx="8" fill="#ffffff" stroke="#e3dfee" stroke-width="2"/>
+      <g id="product-icons" fill="none" stroke="#8a84a0" stroke-width="6">
+        <g transform="translate(650,350)">
+          <path d="M-34 6 V-6 A34 34 0 0 1 34 -6 V6"/>
+          <rect x="-46" y="-2" width="18" height="36" rx="7" fill="#8a84a0" stroke="none"/>
+          <rect x="28" y="-2" width="18" height="36" rx="7" fill="#8a84a0" stroke="none"/>
+        </g>
+        <g transform="translate(790,350)">
+          <rect x="-10" y="-52" width="20" height="14" rx="3"/>
+          <rect x="-18" y="-38" width="36" height="88" rx="10"/>
+          <path d="M-18 -6 h36"/>
+        </g>
+        <g transform="translate(650,560)">
+          <path d="M-30 -12 H30 L24 44 H-24 Z"/>
+          <path d="M-14 -12 V-22 A14 14 0 0 1 14 -22 V-12"/>
+        </g>
+        <g transform="translate(790,560)">
+          <rect x="-30" y="-18" width="60" height="40" rx="6"/>
+          <path d="M-30 -4 h60"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Service label" id="layer-label" font-family="Montserrat, Poppins, 'Segoe UI', Arial, sans-serif">
+    <circle cx="90" cy="972" r="36" fill="#f7941d"/>
+    <path d="M90 952 L106 961 V979 L90 988 L74 979 V961 Z" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M74 961 L90 970 L106 961 M90 970 V988" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
+    <text x="146" y="958" font-size="40" font-weight="800" fill="#221547">Product</text>
+    <text x="146" y="1004" font-size="40" font-weight="800" fill="#221547">Catalogues</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="Next arrow" id="layer-arrow">
+    <circle cx="984" cy="972" r="36" fill="#ffffff"/>
+    <path d="M972 972 h22 M986 964 l8 8 -8 8" fill="none" stroke="#8a84a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
